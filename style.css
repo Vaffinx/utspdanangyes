@@ -28,11 +28,15 @@ body {
 }
 
 .logo {
-  font-size: 22px;
-  font-weight: 700;
-  color: #E36434;
-  text-decoration: none;
-  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: 0px;
+}
+
+.logo img {
+  height: 42px;
+  width: auto;
+  display: block;
 }
 
 .menu {
@@ -45,7 +49,7 @@ body {
 .menu a {
     text-decoration: none;
     color: #4A3B32;
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 400;
 }
 
@@ -839,6 +843,28 @@ body {
   font-weight: 700;
   font-size: 16px;
   color: #E36434;
+}
+
+.footer-logo-teks {
+  display: flex;
+  flex-direction: column;
+  line-height: 0.9;
+}
+
+.footer-logo-atas {
+  font-family: 'Fredoka', 'Poppins', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #E36434;
+  letter-spacing: 0.5px;
+}
+
+.footer-logo-bawah {
+  font-family: 'Fredoka', 'Poppins', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  color: #382920;
+  letter-spacing: 0.5px;
 }
 
 .footer p {
