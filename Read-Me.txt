@@ -1,0 +1,17 @@
+WEBSITE UMKM RISOL MOM KENN
+
+Dikerjakan Oleh: 
+Bima Arya Saputra (KETUA) (06) — UI/UX Designer
+Davin Valerian Triyana Putra (31) — Frontend Developer
+M. Yusuf Fadhillah (13) — Content Writer
+Reno Dzakwan Affandi (16) — Multimedia Designer
+Chello Alencia Araxasander (07) — Web Developer & Tester
+
+Tentang apa website ini?
+Website ini adalah website yang kami buat untuk Jualan UMKM Risol Mom Kenn yang dimiliki oleh ibu Reno.
+
+Figma Link:
+https://www.figma.com/design/j4We5E0fRqC4hHwanxchSl/RISOL-MOM-KENN---Website---Prototype?node-id=0-1&t=AxWZWwoZ27pEbSNn-1
+
+Link Github (kalau kurang update foldernya):
+https://github.com/Vaffinx/utspdanangyes
