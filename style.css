@@ -685,16 +685,17 @@ body {
 .isi-about {
   display: flex;
   gap: 24px;
-  align-items: stretch;
+  align-items: center;
   margin-bottom: 24px;
 }
 
 .foto-about {
-  flex: 1;
+  width: 25%;
+  height: 25%;
+  flex-shrink: 0;
   background-color: #FBECE0;
   border: 2px dashed #D9B69C;
   border-radius: 18px;
-  min-height: 240px;
   overflow: hidden;
   display: flex;
   justify-content: center;
